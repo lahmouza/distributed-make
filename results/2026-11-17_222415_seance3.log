@@ -1,0 +1,120 @@
+=== noeuds et interfaces
+Warning: Permanently added '[chiclet-5.lille.grid5000.fr]:6667' (RSA) to the list of known hosts.
+--- chiclet-5.lille.grid5000.fr : 64
+lo 127.0.0.1/8 br0 172.16.39.5/20 
+Warning: Permanently added '[chiclet-6.lille.grid5000.fr]:6667' (RSA) to the list of known hosts.
+--- chiclet-6.lille.grid5000.fr : 64
+lo 127.0.0.1/8 br0 172.16.39.6/20 
+Warning: Permanently added '[chiclet-7.lille.grid5000.fr]:6667' (RSA) to the list of known hosts.
+--- chiclet-7.lille.grid5000.fr : 64
+lo 127.0.0.1/8 br0 172.16.39.7/20 
+=== 1) performances brutes
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+>> pong sur chiclet-6.lille.grid5000.fr (172.16.39.6), ping sur chiclet-5.lille.grid5000.fr (172.16.39.5), mode mem
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+>> résultats : /home/alahmouz/sysDistribue/results/2026-11-17_222415_raw/pingpong.csv
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+>> pong sur chiclet-6.lille.grid5000.fr (172.16.39.6), ping sur chiclet-5.lille.grid5000.fr (172.16.39.5), mode file
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+>> résultats : /home/alahmouz/sysDistribue/results/2026-11-17_222415_raw/pingpong.csv
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+>> lanceur local sur chiclet-5.lille.grid5000.fr
+>> lanceur distant : maître chiclet-5.lille.grid5000.fr -> worker chiclet-6.lille.grid5000.fr
+>> résultats : /home/alahmouz/sysDistribue/results/2026-11-17_222415_raw/launcher.csv
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+>> résultats : /home/alahmouz/sysDistribue/results/2026-11-17_222415_raw/nfs.csv
+écrit : /home/alahmouz/sysDistribue/results/2026-11-17_222415_raw/summary.md
+>> tableau résumé : /home/alahmouz/sysDistribue/results/2026-11-17_222415_raw/summary.md ; courbes : /home/alahmouz/sysDistribue/results/2026-11-17_222415_raw/fig_*.png
+=== 2) make distribué (2 workers x 32 coeurs, maître seul sur le 1er noeud)
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+>> exécution 0 : maître chiclet-5.lille.grid5000.fr (172.16.39.5), 2 worker(s)
+   RESULT dist-make tasks=4 workers=2 slots=128 makespan_s=0.116027 bytes_sent=24 bytes_received=132
+>> résultats : /home/alahmouz/sysDistribue/results/2026-11-17_222527_make_simple/makespan.csv
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+>> exécution 0 : maître chiclet-5.lille.grid5000.fr (172.16.39.5), 2 worker(s)
+   RESULT dist-make tasks=21 workers=2 slots=128 makespan_s=36.458753 bytes_sent=52085563 bytes_received=208576992
+>> exécution 1 : maître chiclet-5.lille.grid5000.fr (172.16.39.5), 2 worker(s)
+   RESULT dist-make tasks=21 workers=2 slots=128 makespan_s=36.397909 bytes_sent=52085563 bytes_received=208576992
+>> exécution 2 : maître chiclet-5.lille.grid5000.fr (172.16.39.5), 2 worker(s)
+   RESULT dist-make tasks=21 workers=2 slots=128 makespan_s=36.431482 bytes_sent=52085563 bytes_received=208576992
+>> résultats : /home/alahmouz/sysDistribue/results/2026-11-17_222415_make_premier/makespan.csv
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+>> exécution 0 : maître chiclet-5.lille.grid5000.fr (172.16.39.5), 2 worker(s)
+   RESULT dist-make tasks=129 workers=2 slots=128 makespan_s=2.296023 bytes_sent=1792 bytes_received=7168
+>> exécution 1 : maître chiclet-5.lille.grid5000.fr (172.16.39.5), 2 worker(s)
+   RESULT dist-make tasks=129 workers=2 slots=128 makespan_s=2.309732 bytes_sent=1792 bytes_received=7168
+>> exécution 2 : maître chiclet-5.lille.grid5000.fr (172.16.39.5), 2 worker(s)
+   RESULT dist-make tasks=129 workers=2 slots=128 makespan_s=2.303496 bytes_sent=1792 bytes_received=7168
+>> résultats : /home/alahmouz/sysDistribue/results/2026-11-17_222415_make_sleep/makespan.csv
+=== 3) références séquentielles
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+   rep 0 : 499.603893 s
+>> résultats : /home/alahmouz/sysDistribue/results/2026-11-17_222415_make_premier/seq_makespan.csv
+=== fin

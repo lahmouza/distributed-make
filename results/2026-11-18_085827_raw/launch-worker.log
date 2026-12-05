@@ -1,0 +1,18 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/home/alahmouz/sysDistribue/target/sysd-make.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+08:59:19.880 INFO  [Slf4jLogger] Slf4jLogger started
+SLF4J(W): A number (3) of logging calls during the initialization phase have been intercepted and are
+SLF4J(W): now being replayed. These are subject to the filtering rules of the underlying logging system.
+SLF4J(W): See also https://www.slf4j.org/codes.html#replay
+08:59:19.882 WARN  [RemoteActorRefProvider] Using the 'remote' ActorRefProvider directly, which is a low-level layer. For most use cases, the 'cluster' abstraction on top of remoting is more suitable instead.
+08:59:19.882 WARN  [RemoteActorRefProvider] Pekko Cluster not in use - Using Pekko Cluster is recommended if you need remote watch and deploy.
+08:59:20.083 INFO  [ArteryTransport] Remoting started with transport [Artery tcp]; listening on address [pekko://sysd@172.18.20.11:25541] and bound to [pekko://sysd@0.0.0.0:25541] with UID [-7664335129777042123]
+08:59:20.375 INFO  [MakeWorker] worker 172.18.20.11 (1 slots, répertoire /tmp/sysd-launch-alahmouz) -> maître pekko://sysd@172.18.20.1:25540/user
+08:59:20.858 WARN  [RemoteActorRefProvider] Dropped remote Watch: disabled for [Actor[pekko://sysd/user] -> Actor[pekko://sysd@172.18.20.1:25540/user]]
+08:59:21.443 INFO  [MakeWorker] arrêt demandé par le maître : fin du benchmark
+08:59:21.455 INFO  [CoordinatedShutdown] Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+08:59:21.463 INFO  [RemoteActorRefProvider$RemotingTerminator] Shutting down remote daemon.
+08:59:21.464 INFO  [RemoteActorRefProvider$RemotingTerminator] Remote daemon shut down; proceeding with flushing remote transports.
+08:59:23.488 INFO  [RemoteActorRefProvider$RemotingTerminator] Remoting shut down.

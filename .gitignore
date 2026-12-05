@@ -1,0 +1,9 @@
+target/
+*.class
+# sorties des exemples quand on lance le make en local
+makefiles/simple/left.txt
+makefiles/simple/right.txt
+makefiles/simple/final.txt
+makefiles/sleep/*.out
+makefiles/premier/premier
+makefiles/premier/list*.txt

@@ -1,0 +1,13 @@
+## dist-make
+date: 2026-11-17T22:27:33+01:00
+git_sha: none
+git_modified_files: 0
+site: lille.grid5000.fr
+oar_job_id: 2249962
+nodes: chiclet-5.lille.grid5000.fr chiclet-6.lille.grid5000.fr chiclet-7.lille.grid5000.fr 
+cpu: AMD EPYC 7301 16-Core Processor x 64
+net_iface: auto
+java: openjdk version "25.0.5" 2026-10-20
+java_opts: -Xms1g -Xmx8g -XX:+UseParallelGC
+params: makefile=/home/alahmouz/sysDistribue/makefiles/sleep/Makefile target=defaut master=chiclet-5.lille.grid5000.fr(172.16.39.5) workers=chiclet-6.lille.grid5000.fr chiclet-7.lille.grid5000.fr slots=nproc reps=3
+

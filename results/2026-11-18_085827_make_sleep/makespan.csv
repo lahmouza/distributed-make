@@ -1,0 +1,4 @@
+makefile,rep,tasks,workers,slots,makespan_s,bytes_sent,bytes_received
+sleep,0,129,2,64,4.194425,1856,7424
+sleep,1,129,2,64,4.205357,1856,7424
+sleep,2,129,2,64,4.198008,1856,7424

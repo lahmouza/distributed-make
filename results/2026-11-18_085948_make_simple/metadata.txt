@@ -1,0 +1,13 @@
+## dist-make
+date: 2026-11-18T08:59:48+01:00
+git_sha: none
+git_modified_files: 0
+site: grenoble.grid5000.fr
+oar_job_id: 3172274
+nodes: dahu-1.grenoble.grid5000.fr dahu-11.grenoble.grid5000.fr dahu-12.grenoble.grid5000.fr 
+cpu: Intel(R) Xeon(R) Gold 6130 CPU @ 2.10GHz x 64
+net_iface: auto
+java: openjdk version "25.0.5" 2026-10-20
+java_opts: -Xms1g -Xmx8g -XX:+UseParallelGC
+params: makefile=/home/alahmouz/sysDistribue/makefiles/simple/Makefile target=defaut master=dahu-1.grenoble.grid5000.fr(172.18.20.1) workers=dahu-11.grenoble.grid5000.fr dahu-12.grenoble.grid5000.fr slots=32 reps=1
+

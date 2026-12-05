@@ -1,0 +1,20 @@
+/var/lib/oar/.batch_job_bashrc: line 5: /home/alahmouz/.bashrc: No such file or directory
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.apache.pekko.util.Unsafe (file:/home/alahmouz/sysDistribue/target/sysd-make.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.pekko.util.Unsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+08:58:47.948 INFO  [Slf4jLogger] Slf4jLogger started
+SLF4J(W): A number (3) of logging calls during the initialization phase have been intercepted and are
+SLF4J(W): now being replayed. These are subject to the filtering rules of the underlying logging system.
+SLF4J(W): See also https://www.slf4j.org/codes.html#replay
+08:58:47.951 WARN  [RemoteActorRefProvider] Using the 'remote' ActorRefProvider directly, which is a low-level layer. For most use cases, the 'cluster' abstraction on top of remoting is more suitable instead.
+08:58:47.951 WARN  [RemoteActorRefProvider] Pekko Cluster not in use - Using Pekko Cluster is recommended if you need remote watch and deploy.
+08:58:48.141 INFO  [ArteryTransport] Remoting started with transport [Artery tcp]; listening on address [pekko://sysd@172.18.20.1:25531] and bound to [pekko://sysd@0.0.0.0:25531] with UID [-3374125355918754026]
+08:58:49.329 INFO  [PingPong$Ping] connecté à 172.18.20.11:25530 : 500 échanges d'échauffement puis 27 tailles x 30 mesures (ordre aléatoire)
+08:59:15.990 INFO  [PingPong$Ping] mesures terminées -> /home/alahmouz/sysDistribue/results/2026-11-18_085827_raw/pingpong.csv
+08:59:16.012 INFO  [CoordinatedShutdown] Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+08:59:16.021 INFO  [RemoteActorRefProvider$RemotingTerminator] Shutting down remote daemon.
+08:59:16.022 INFO  [RemoteActorRefProvider$RemotingTerminator] Remote daemon shut down; proceeding with flushing remote transports.
+08:59:16.046 WARN  [Materializer] [outbound connection to [pekko://sysd@172.18.20.11:25530], control stream] Upstream failed, cause: StreamTcpException: The connection has been aborted
+08:59:16.046 WARN  [Materializer] [outbound connection to [pekko://sysd@172.18.20.11:25530], message stream] Upstream failed, cause: StreamTcpException: The connection has been aborted
+08:59:16.051 INFO  [RemoteActorRefProvider$RemotingTerminator] Remoting shut down.

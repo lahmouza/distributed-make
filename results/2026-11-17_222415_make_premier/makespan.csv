@@ -1,0 +1,4 @@
+makefile,rep,tasks,workers,slots,makespan_s,bytes_sent,bytes_received
+premier,0,21,2,128,36.458753,52085563,208576992
+premier,1,21,2,128,36.397909,52085563,208576992
+premier,2,21,2,128,36.431482,52085563,208576992
