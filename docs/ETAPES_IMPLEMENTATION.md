@@ -65,7 +65,6 @@ scripts/g5k/*.sh                          réservation, mesures, démo, sur Grid
 scripts/local/demo_local.sh               démo maître + 2 workers sur une seule machine
 analysis/analyse_raw.py                   tableau résumé + courbes + calibration du modèle
 makefiles/                                exemples du cours (premier, matrix, blender) + simple + sleep
-CAHIER_DE_LABORATOIRE.org                 journal des expériences (exigé par le sujet)
 ```
 
 ---

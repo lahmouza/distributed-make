@@ -7,3 +7,11 @@ makefiles/simple/final.txt
 makefiles/sleep/*.out
 makefiles/premier/premier
 makefiles/premier/list*.txt
+
+# fichiers personnels / non publiables
+CAHIER_DE_LABORATOIRE.org
+sujet_sysd.pdf
+docs/Guide_Seance3.pdf
+results/**/*.log
+results/*.log
+results/**/metadata.txt
